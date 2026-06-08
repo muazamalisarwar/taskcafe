@@ -64,3 +64,4 @@ const Modal: React.FC<ModalProps> = ({ width, onClose: tellParentToClose, render
 };
 
 export default Modal;
+

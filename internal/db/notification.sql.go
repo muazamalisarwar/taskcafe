@@ -381,3 +381,4 @@ func (q *Queries) MarkNotificationAsRead(ctx context.Context, arg MarkNotificati
 	)
 	return err
 }
+

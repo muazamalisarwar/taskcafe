@@ -1222,3 +1222,4 @@ type taskChecklistResolver struct{ *Resolver }
 type taskChecklistItemResolver struct{ *Resolver }
 type taskCommentResolver struct{ *Resolver }
 type taskLabelResolver struct{ *Resolver }
+

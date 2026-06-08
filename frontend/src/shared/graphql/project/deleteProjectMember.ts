@@ -13,3 +13,4 @@ export const DELETE_PROJECT_MEMBER_MUTATION = gql`
 `;
 
 export default DELETE_PROJECT_MEMBER_MUTATION;
+

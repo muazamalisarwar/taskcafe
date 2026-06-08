@@ -37,3 +37,4 @@ const UserOption: React.FC<UserOptionProps> = ({ isDisabled, isFocused, innerPro
 };
 
 export default UserOption;
+

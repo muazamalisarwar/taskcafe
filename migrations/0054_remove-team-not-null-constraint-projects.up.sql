@@ -1,1 +1,2 @@
 ALTER TABLE project ALTER COLUMN team_id DROP NOT NULL;
+

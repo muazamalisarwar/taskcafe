@@ -33,3 +33,4 @@ AngleDownOld.defaultProps = {
 };
 
 export default AngleDownOld;
+

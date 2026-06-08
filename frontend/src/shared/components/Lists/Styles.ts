@@ -40,3 +40,4 @@ export const BoardWrapper = styled.div`
   left: 0;
 `;
 export default Container;
+

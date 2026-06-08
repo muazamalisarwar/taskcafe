@@ -215,3 +215,4 @@ func GetDatabaseConfig() DatabaseConfig {
 		Host:     viper.GetString(DatabaseHost),
 	}
 }
+

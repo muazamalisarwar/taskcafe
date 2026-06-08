@@ -10,3 +10,4 @@ services:
       - postgres
     networks:
       - taskcafe-test
+

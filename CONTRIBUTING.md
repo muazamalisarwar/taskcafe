@@ -49,3 +49,4 @@ chore: update gqlgen dependency to v2.6.0
 docs(README): add new contributing section
 fix: remove debug log statements
 ```
+

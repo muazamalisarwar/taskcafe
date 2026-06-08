@@ -79,3 +79,4 @@ func (q *Queries) GetLabelColors(ctx context.Context) ([]LabelColor, error) {
 	}
 	return items, nil
 }
+

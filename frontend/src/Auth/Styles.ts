@@ -21,3 +21,4 @@ export const LoginWrapper = styled.div`
     margin-top: 50vh;
   }
 `;
+

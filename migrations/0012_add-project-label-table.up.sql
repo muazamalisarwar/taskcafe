@@ -5,3 +5,4 @@ CREATE TABLE project_label (
   created_date timestamptz NOT NULL,
   name text
 );
+

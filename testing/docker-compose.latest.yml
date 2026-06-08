@@ -31,3 +31,4 @@ volumes:
 networks:
   taskcafe-latest-test:
     driver: bridge
+

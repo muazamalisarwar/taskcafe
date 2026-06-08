@@ -66,3 +66,4 @@ UPDATE task SET short_id = encode(gen_random_bytes(6), 'base64');
 ALTER TABLE task ALTER COLUMN short_id SET NOT NULL;
 ALTER TABLE task ADD CONSTRAINT task_short_id_unique UNIQUE (short_id);
 CREATE TRIGGER trigger_task_short_id BEFORE INSERT ON task FOR EACH ROW EXECUTE PROCEDURE unique_short_id();
+

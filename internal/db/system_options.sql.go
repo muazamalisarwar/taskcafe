@@ -39,3 +39,4 @@ func (q *Queries) GetSystemOptionByKey(ctx context.Context, key string) (GetSyst
 	err := row.Scan(&i.Key, &i.Value)
 	return i, err
 }
+

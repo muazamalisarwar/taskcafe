@@ -18,3 +18,4 @@ const ArrowLeft = ({ width, height, color }: Props) => {
 };
 
 export default ArrowLeft;
+

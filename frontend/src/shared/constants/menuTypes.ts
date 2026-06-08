@@ -5,3 +5,4 @@ const MenuTypes = {
 };
 
 export default MenuTypes;
+

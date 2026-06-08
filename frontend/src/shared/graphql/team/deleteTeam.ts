@@ -12,3 +12,4 @@ export const DELETE_TEAM_MUTATION = gql`
 `;
 
 export default DELETE_TEAM_MUTATION;
+

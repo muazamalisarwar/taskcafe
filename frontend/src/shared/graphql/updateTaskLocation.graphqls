@@ -12,3 +12,4 @@ mutation updateTaskLocation($taskID: UUID!, $taskGroupID: UUID!, $position: Floa
     }
   }
 }
+

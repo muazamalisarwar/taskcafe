@@ -10,3 +10,4 @@ const Filter: React.FC<IconProps> = ({ width = '16px', height = '16px', classNam
 };
 
 export default Filter;
+

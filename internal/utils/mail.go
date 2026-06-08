@@ -83,3 +83,4 @@ func SendEmailInvite(cfg config.EmailConfig, invite EmailInvite) error {
 	}
 	return nil
 }
+

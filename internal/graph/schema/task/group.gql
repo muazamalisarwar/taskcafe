@@ -75,3 +75,4 @@ input NewTaskGroup {
   name: String!
   position: Float!
 }
+

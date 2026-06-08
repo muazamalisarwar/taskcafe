@@ -724,3 +724,4 @@ export const WatchedCheckmark = styled(Checkmark)`
   position: absolute;
   right: 16px;
 `;
+

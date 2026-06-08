@@ -678,3 +678,4 @@ const NotificationPopup: React.FC<NotificationPopupProps> = ({ onToggleRead }) =
 };
 
 export default NotificationPopup;
+

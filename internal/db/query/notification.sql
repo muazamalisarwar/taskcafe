@@ -48,3 +48,4 @@ SELECT n.*, nn.* FROM notification_notified AS nn
   AND (@enable_action_type::boolean = false OR n.action_type = ANY(@action_type::text[]))
   ORDER BY n.created_on DESC
   LIMIT @limit_rows::int;
+

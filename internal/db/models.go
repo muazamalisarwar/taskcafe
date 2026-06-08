@@ -262,3 +262,4 @@ type UserAccountInvited struct {
 	InvitedOn            time.Time `json:"invited_on"`
 	HasJoined            bool      `json:"has_joined"`
 }
+

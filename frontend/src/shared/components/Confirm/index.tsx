@@ -53,3 +53,4 @@ const Confirm = ({ hasFailed, hasConfirmToken }: ConfirmProps) => {
 };
 
 export default Confirm;
+

@@ -67,3 +67,4 @@ const NavBar: React.FC<NavBarProps> = ({ menuType, name, match }) => {
 };
 
 export default NavBar;
+

@@ -88,3 +88,4 @@ export const GET_TEAM_QUERY = gql`
 `;
 
 export default GET_TEAM_QUERY;
+

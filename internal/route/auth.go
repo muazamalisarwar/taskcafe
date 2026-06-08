@@ -350,3 +350,4 @@ func (rs authResource) Routes(taskcafeHandler TaskcafeHandler) chi.Router {
 	r.Post("/validate", taskcafeHandler.ValidateAuthTokenHandler)
 	return r
 }
+

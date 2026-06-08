@@ -100,3 +100,4 @@ export default function shouldMetaFilter(task: Task, filters: TaskMetaFilters) {
   }
   return false;
 }
+

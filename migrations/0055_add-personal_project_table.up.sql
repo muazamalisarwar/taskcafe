@@ -3,3 +3,4 @@ CREATE TABLE personal_project (
   project_id uuid NOT NULL REFERENCES project(project_id) ON DELETE CASCADE,
   user_id uuid NOT NULL REFERENCES user_account(user_id) ON DELETE CASCADE
 );
+

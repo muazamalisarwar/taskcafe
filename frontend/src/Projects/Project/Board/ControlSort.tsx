@@ -85,3 +85,4 @@ const ControlSort: React.FC<ControlSortProps> = ({ sorting, onChangeTaskSorting 
 };
 
 export default ControlSort;
+

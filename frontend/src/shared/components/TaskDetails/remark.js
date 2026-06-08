@@ -62,3 +62,4 @@ function plugin(options) {
 }
 
 export default plugin;
+

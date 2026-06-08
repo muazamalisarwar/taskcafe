@@ -15,3 +15,4 @@ const Bin = ({ size, color }: Props) => {
 };
 
 export default Bin;
+

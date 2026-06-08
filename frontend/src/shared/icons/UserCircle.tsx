@@ -10,3 +10,4 @@ const UserCircle: React.FC<IconProps> = ({ width = '16px', height = '16px', clas
 };
 
 export default UserCircle;
+

@@ -233,3 +233,4 @@ func (q *Queries) GetTeamsForUserIDWhereAdmin(ctx context.Context, userID uuid.U
 	}
 	return items, nil
 }
+

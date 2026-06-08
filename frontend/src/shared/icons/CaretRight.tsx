@@ -10,3 +10,4 @@ const CaretRight: React.FC<IconProps> = ({ width = '16px', height = '16px', clas
 };
 
 export default CaretRight;
+

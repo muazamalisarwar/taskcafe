@@ -71,3 +71,4 @@ func newMigrateCmd() *cobra.Command {
 	}
 	return c
 }
+

@@ -87,3 +87,4 @@ const ProjectPopup: React.FC<ProjectPopupProps> = ({ history, name, projectID, p
 };
 
 export default ProjectPopup;
+

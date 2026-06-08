@@ -80,3 +80,4 @@ CardComposer.defaultProps = {
 };
 
 export default CardComposer;
+

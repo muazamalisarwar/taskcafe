@@ -46,3 +46,4 @@ type InvitedMember {
   email: String!
   invitedOn: Time!
 }
+

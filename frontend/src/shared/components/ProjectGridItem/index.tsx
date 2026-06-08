@@ -35,3 +35,4 @@ const ProjectsList = ({ project }: Props) => {
 };
 
 export default ProjectsList;
+

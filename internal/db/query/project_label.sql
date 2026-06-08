@@ -19,3 +19,4 @@ UPDATE project_label SET label_color_id = $2 WHERE project_label_id = $1 RETURNI
 
 -- name: UpdateProjectLabel :one
 UPDATE project_label SET name = $2, label_color_id = $3 WHERE project_label_id = $1 RETURNING *;
+

@@ -190,3 +190,4 @@ func (r *teamResolver) Members(ctx context.Context, obj *db.Team) ([]Member, err
 func (r *Resolver) Team() TeamResolver { return &teamResolver{r} }
 
 type teamResolver struct{ *Resolver }
+

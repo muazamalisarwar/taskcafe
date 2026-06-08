@@ -3,3 +3,4 @@ CREATE TABLE label_color (
   color_hex TEXT NOT NULL,
   position FLOAT NOT NULL
 );
+

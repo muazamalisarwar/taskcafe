@@ -10,3 +10,4 @@ const Crown: React.FC<IconProps> = ({ width = '16px', height = '16px', onClick, 
 };
 
 export default Crown;
+

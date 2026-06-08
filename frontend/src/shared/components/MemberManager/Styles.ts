@@ -95,3 +95,4 @@ export const ActiveIconWrapper = styled.div`
   right: 0;
   padding: 11px;
 `;
+

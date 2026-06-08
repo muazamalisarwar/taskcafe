@@ -7,3 +7,4 @@ CREATE TABLE task_checklist_item (
   position float NOT NULL,
   due_date timestamptz
 );
+

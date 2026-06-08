@@ -19,3 +19,4 @@ type DeleteTeamPayload {
   team: Team!
   projects: [Project!]!
 }
+

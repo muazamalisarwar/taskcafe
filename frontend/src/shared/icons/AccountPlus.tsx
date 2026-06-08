@@ -10,3 +10,4 @@ const AccountPlus: React.FC<IconProps> = ({ width = '16px', height = '16px', cla
 };
 
 export default AccountPlus;
+

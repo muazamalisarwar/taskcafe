@@ -739,3 +739,4 @@ const Details: React.FC<DetailsProps> = ({
 };
 
 export default Details;
+

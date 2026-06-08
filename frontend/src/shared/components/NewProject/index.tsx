@@ -287,3 +287,4 @@ const NewProject: React.FC<NewProjectProps> = ({ initialTeamID, teams, onClose, 
 };
 
 export default NewProject;
+

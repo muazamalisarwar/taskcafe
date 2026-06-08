@@ -5,3 +5,4 @@ mutation updateTaskName($taskID: UUID!, $name: String!) {
     position
   }
 }
+

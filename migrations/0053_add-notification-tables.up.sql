@@ -13,3 +13,4 @@ CREATE TABLE notification (
   notifier_id uuid NOT NULL REFERENCES user_account(user_id) ON DELETE CASCADE,
   read boolean NOT NULL DEFAULT false
 );
+

@@ -122,3 +122,4 @@ type TaskChecklist {
   position: Float!
   items: [TaskChecklistItem!]!
 }
+

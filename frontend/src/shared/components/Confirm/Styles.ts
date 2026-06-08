@@ -101,3 +101,4 @@ export const LogoWrapper = styled.div`
   color: rgb(222, 235, 255);
   border-bottom: 1px solid rgba(65, 69, 97, 0.65);
 `;
+

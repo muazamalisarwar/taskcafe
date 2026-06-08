@@ -40,3 +40,4 @@ export const LoadingSpinnerWrapper = styled.div<{ color: string; size: string; b
 `;
 
 export default LoadingSpinnerWrapper;
+

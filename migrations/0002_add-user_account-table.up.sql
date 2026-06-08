@@ -7,3 +7,4 @@ CREATE TABLE user_account (
   username text NOT NULL UNIQUE,
   password_hash text NOT NULL
 );
+

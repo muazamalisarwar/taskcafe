@@ -18,3 +18,4 @@ FROM alpine:latest
 WORKDIR /root/
 COPY --from=backend /usr/src/app/dist/taskcafe .
 CMD ["./taskcafe", "web"]
+

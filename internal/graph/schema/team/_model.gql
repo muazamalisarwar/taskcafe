@@ -10,3 +10,4 @@ type TeamPermission {
   team: RoleCode!
   org: RoleCode!
 }
+

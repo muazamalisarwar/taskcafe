@@ -12,3 +12,4 @@ DELETE FROM auth_token WHERE user_id = $1;
 
 -- name: DeleteExpiredTokens :exec
 DELETE FROM auth_token WHERE expires_at <= NOW();
+

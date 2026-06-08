@@ -4,3 +4,4 @@ CREATE TABLE task_assigned (
   user_id uuid NOT NULL REFERENCES user_account(user_id),
   assigned_date timestamptz NOT NULL
 );
+

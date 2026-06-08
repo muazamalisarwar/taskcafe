@@ -27,3 +27,4 @@ func (r *taskGroupResolver) Tasks(ctx context.Context, obj *db.TaskGroup) ([]db.
 func (r *Resolver) TaskGroup() TaskGroupResolver { return &taskGroupResolver{r} }
 
 type taskGroupResolver struct{ *Resolver }
+

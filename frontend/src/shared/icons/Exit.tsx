@@ -14,3 +14,4 @@ const Exit = ({ size, color }: Props) => {
 };
 
 export default Exit;
+

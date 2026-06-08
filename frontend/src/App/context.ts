@@ -19,3 +19,4 @@ export const useCurrentUser = () => {
 };
 
 export default UserContext;
+

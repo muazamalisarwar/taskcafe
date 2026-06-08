@@ -102,3 +102,4 @@ export const LogoWrapper = styled.div`
   color: rgb(222, 235, 255);
   border-bottom: 1px solid ${props => mixin.rgba(props.theme.colors.alternate, 0.65)};
 `;
+

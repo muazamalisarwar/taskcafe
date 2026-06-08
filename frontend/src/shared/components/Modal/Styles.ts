@@ -32,3 +32,4 @@ export const StyledModal = styled.div<{ width: number; height: number }>`
   border-radius: 6px;
   ${mixin.boxShadowMedium}
 `;
+

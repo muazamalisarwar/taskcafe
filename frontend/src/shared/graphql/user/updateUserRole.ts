@@ -15,3 +15,4 @@ export const UPDATE_USER_ROLE_MUTATION = gql`
 `;
 
 export default UPDATE_USER_ROLE_MUTATION;
+

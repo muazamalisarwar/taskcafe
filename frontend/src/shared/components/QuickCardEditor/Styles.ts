@@ -95,3 +95,4 @@ export const CloseButton = styled.div`
   z-index: 40;
   cursor: pointer;
 `;
+

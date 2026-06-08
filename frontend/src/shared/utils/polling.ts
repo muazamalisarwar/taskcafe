@@ -12,3 +12,4 @@ const polling = {
 };
 
 export default polling;
+

@@ -43,3 +43,4 @@ const ProfileIcon: React.FC<ProfileIconProps> = ({ user, onProfileClick, size })
 };
 
 export default ProfileIcon;
+

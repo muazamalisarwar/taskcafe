@@ -20,3 +20,4 @@ UPDATE task_activity SET active = false WHERE task_activity_id = (
   AND ta.created_at >= NOW() - INTERVAL '5 minutes'
   ORDER BY created_at DESC LIMIT 1
 );
+

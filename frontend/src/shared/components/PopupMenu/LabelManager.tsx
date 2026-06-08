@@ -85,3 +85,4 @@ const LabelManager: React.FC<Props> = ({ labels, taskLabels, onLabelToggle, onLa
   );
 };
 export default LabelManager;
+

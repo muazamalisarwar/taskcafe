@@ -4,3 +4,4 @@ CREATE TABLE project (
   created_at timestamptz NOT NULL,
   name text NOT NULL
 );
+

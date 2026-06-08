@@ -125,3 +125,4 @@ func NewRouter(dbConnection *sqlx.DB, redisClient *redis.Client, jobServer *mach
 
 	return r, nil
 }
+

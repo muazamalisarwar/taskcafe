@@ -10,3 +10,4 @@ const Bolt: React.FC<IconProps> = ({ width = '16px', height = '16px' }) => {
 };
 
 export default Bolt;
+

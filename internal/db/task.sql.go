@@ -1046,3 +1046,4 @@ func (q *Queries) UpdateTaskPosition(ctx context.Context, arg UpdateTaskPosition
 	)
 	return i, err
 }
+

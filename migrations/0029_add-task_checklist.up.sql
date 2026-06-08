@@ -5,3 +5,4 @@ CREATE TABLE task_checklist (
   name text NOT NULL,
   position float NOT NULL
 );
+

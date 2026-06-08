@@ -3,3 +3,4 @@ mutation deleteProjectLabel($projectLabelID: UUID!) {
     id
   }
 }
+

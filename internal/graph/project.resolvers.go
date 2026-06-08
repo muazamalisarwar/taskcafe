@@ -437,3 +437,4 @@ func (r *Resolver) ProjectLabel() ProjectLabelResolver { return &projectLabelRes
 type labelColorResolver struct{ *Resolver }
 type projectResolver struct{ *Resolver }
 type projectLabelResolver struct{ *Resolver }
+

@@ -51,3 +51,4 @@ func (m *MachineryLogger) Panicf(format string, args ...interface{}) {
 func (m *MachineryLogger) Panicln(args ...interface{}) {
 	log.Panic(args...)
 }
+

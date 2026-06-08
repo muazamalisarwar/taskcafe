@@ -34,3 +34,4 @@ func EncodeCursor(t time.Time, id uuid.UUID) string {
 	key := fmt.Sprintf("%s,%s", t.Format(time.RFC3339Nano), id.String())
 	return base64.StdEncoding.EncodeToString([]byte(key))
 }
+

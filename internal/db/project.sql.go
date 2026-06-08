@@ -575,3 +575,4 @@ func (q *Queries) UpdateProjectNameByID(ctx context.Context, arg UpdateProjectNa
 	)
 	return i, err
 }
+

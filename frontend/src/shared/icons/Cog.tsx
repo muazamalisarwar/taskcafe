@@ -17,3 +17,4 @@ const Cog = ({ size, color }: Props) => {
 };
 
 export default Cog;
+

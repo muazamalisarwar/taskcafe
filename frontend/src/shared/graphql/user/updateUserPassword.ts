@@ -9,3 +9,4 @@ export const UPDATE_USER_PASSWORD_MUTATION = gql`
 `;
 
 export default UPDATE_USER_PASSWORD_MUTATION;
+

@@ -41,3 +41,4 @@ const Icon: React.FC<Props> = ({ width, height, viewBox, className, onClick, chi
 };
 
 export default Icon;
+

@@ -6,3 +6,4 @@ CREATE TABLE refresh_token (
   created_at timestamptz NOT NULL,
   expires_at timestamptz NOT NULL
 );
+

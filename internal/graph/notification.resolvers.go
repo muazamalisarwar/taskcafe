@@ -382,3 +382,4 @@ func (r *subscriptionResolver) NotificationAdded(ctx context.Context) (<-chan *N
 func (r *Resolver) Notification() NotificationResolver { return &notificationResolver{r} }
 
 type notificationResolver struct{ *Resolver }
+

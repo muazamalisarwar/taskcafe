@@ -14,3 +14,4 @@ const OptionValue = ({ data, removeProps }: any) => {
 };
 
 export default OptionValue;
+

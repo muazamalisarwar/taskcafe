@@ -16,3 +16,4 @@ generates:
       withHooks: true
       scalars:
         UUID: string
+

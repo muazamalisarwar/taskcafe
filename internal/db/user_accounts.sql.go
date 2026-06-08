@@ -644,3 +644,4 @@ func (q *Queries) UpdateUserRole(ctx context.Context, arg UpdateUserRoleParams) 
 	)
 	return i, err
 }
+

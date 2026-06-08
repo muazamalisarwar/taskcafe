@@ -26,3 +26,4 @@ const Star = ({ width, height, color, filled }: Props) => {
 };
 
 export default Star;
+

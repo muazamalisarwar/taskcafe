@@ -66,3 +66,4 @@ func newResetPasswordCmd() *cobra.Command {
 		},
 	}
 }
+

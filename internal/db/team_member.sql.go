@@ -150,3 +150,4 @@ func (q *Queries) UpdateTeamMemberRole(ctx context.Context, arg UpdateTeamMember
 	)
 	return i, err
 }
+

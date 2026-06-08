@@ -54,3 +54,4 @@ SELECT project_id FROM task_checklist_item AS tci
   INNER JOIN task ON task.task_id = task_checklist.task_id
   INNER JOIN task_group ON task_group.task_group_id = task.task_group_id
   WHERE tci.task_checklist_item_id = $1;
+

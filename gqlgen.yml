@@ -47,3 +47,4 @@ models:
 
   UUID:
     model: github.com/jordanknott/taskcafe/internal/graph.UUID
+

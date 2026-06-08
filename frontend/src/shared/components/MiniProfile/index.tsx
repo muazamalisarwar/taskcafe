@@ -189,3 +189,4 @@ const MiniProfile: React.FC<MiniProfileProps> = ({
 };
 
 export default MiniProfile;
+

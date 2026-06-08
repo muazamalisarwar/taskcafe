@@ -11,3 +11,4 @@ const DoubleChevronUp: React.FC<IconProps> = ({ width = '16px', height = '16px',
 };
 
 export default DoubleChevronUp;
+

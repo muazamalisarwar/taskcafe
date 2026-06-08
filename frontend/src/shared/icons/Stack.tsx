@@ -14,3 +14,4 @@ const Stack = ({ size, color }: Props) => {
 };
 
 export default Stack;
+

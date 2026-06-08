@@ -21,3 +21,4 @@ func (h *TaskcafeHandler) PublicSettings(w http.ResponseWriter, r *http.Request)
 	}
 	json.NewEncoder(w).Encode(PublicSettingsResponse{IsConfigured: userExists, AllowPublicRegistration: false})
 }
+

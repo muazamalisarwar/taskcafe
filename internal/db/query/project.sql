@@ -86,3 +86,4 @@ UPDATE project SET public_on = $2 WHERE project_id = $1 RETURNING *;
 
 -- name: GetPublicOn :one
 SELECT public_on FROM project WHERE project_id = $1;
+

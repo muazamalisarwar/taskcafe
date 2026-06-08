@@ -10,3 +10,4 @@ const Paperclip: React.FC<IconProps> = ({ width = '16px', height = '16px', class
 };
 
 export default Paperclip;
+

@@ -16,3 +16,4 @@ SELECT * FROM task_label WHERE task_id = $1 AND project_label_id = $2;
 
 -- name: DeleteTaskLabelForTaskByProjectLabelID :exec
 DELETE FROM task_label WHERE project_label_id = $2 AND task_id = $1;
+

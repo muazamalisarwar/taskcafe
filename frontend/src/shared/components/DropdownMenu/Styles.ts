@@ -72,3 +72,4 @@ export const Separator = styled.div`
   border-top: 1px solid #414561;
   margin: 0.25rem !important;
 `;
+

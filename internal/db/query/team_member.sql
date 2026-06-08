@@ -19,3 +19,4 @@ UPDATE team_member SET role_code = $3 WHERE user_id = $2 AND team_id = $1
 
 -- name: GetTeamMemberByID :one
 SELECT * FROM team_member WHERE team_id = $1 AND user_id = $2;
+

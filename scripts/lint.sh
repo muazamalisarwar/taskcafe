@@ -12,3 +12,4 @@ done
 if [ "$PASS" = "false" ]; then
     exit 1
 fi
+

@@ -129,3 +129,4 @@ func (q *Queries) SetInactiveLastMoveForTaskID(ctx context.Context, taskID uuid.
 	_, err := q.db.ExecContext(ctx, setInactiveLastMoveForTaskID, taskID)
 	return err
 }
+

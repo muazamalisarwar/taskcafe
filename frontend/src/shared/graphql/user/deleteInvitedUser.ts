@@ -11,3 +11,4 @@ export const DELETE_INVITED_USER_MUTATION = gql`
 `;
 
 export default DELETE_INVITED_USER_MUTATION;
+

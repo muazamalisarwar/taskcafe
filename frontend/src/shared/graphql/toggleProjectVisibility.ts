@@ -12,3 +12,4 @@ export const DELETE_PROJECT_MUTATION = gql`
 `;
 
 export default DELETE_PROJECT_MUTATION;
+

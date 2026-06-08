@@ -15,3 +15,4 @@ const Users = ({ size, color }: Props) => {
 };
 
 export default Users;
+

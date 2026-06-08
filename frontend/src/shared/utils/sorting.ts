@@ -130,3 +130,4 @@ export function sortTasks(a: Task, b: Task, taskSorting: TaskSorting) {
   }
   return 0;
 }
+

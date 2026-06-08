@@ -34,3 +34,4 @@ CREATE TABLE account_setting_value (
   allowed_value_id uuid REFERENCES account_setting_allowed_values(allowed_value_id) ON DELETE CASCADE,
   unconstrained_value text
 );
+

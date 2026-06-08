@@ -104,3 +104,4 @@ type ActivityData struct {
 type NotifiedData struct {
 	Data map[string]string
 }
+

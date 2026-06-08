@@ -4,3 +4,4 @@ CREATE TABLE project_member (
   user_id uuid NOT NULL REFERENCES user_account(user_id) ON DELETE CASCADE,
   added_at timestamptz NOT NULL
 );
+

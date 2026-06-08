@@ -189,3 +189,4 @@ func (q *Queries) UpdateTaskGroupLocation(ctx context.Context, arg UpdateTaskGro
 	)
 	return i, err
 }
+

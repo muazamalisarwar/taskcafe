@@ -12,3 +12,4 @@ export const DELETE_USER_MUTATION = gql`
 `;
 
 export default DELETE_USER_MUTATION;
+

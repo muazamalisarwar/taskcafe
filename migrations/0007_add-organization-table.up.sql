@@ -5,3 +5,4 @@ CREATE TABLE organization (
 );
 
 INSERT INTO organization (created_at, name) VALUES (NOW(), 'sys_default_organization');
+

@@ -4,3 +4,4 @@ ALTER TABLE task_group
   FOREIGN KEY (project_id)
   REFERENCES project(project_id)
   ON DELETE CASCADE;
+

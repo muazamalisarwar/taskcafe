@@ -10,3 +10,4 @@ const Tags: React.FC<IconProps> = ({ width = '16px', height = '16px' }) => {
 };
 
 export default Tags;
+

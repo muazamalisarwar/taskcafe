@@ -36,3 +36,4 @@ input UpdateProjectLabelColor {
   projectLabelID: UUID!
   labelColorID: UUID!
 }
+

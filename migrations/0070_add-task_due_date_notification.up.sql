@@ -13,3 +13,4 @@ CREATE TABLE task_due_date_reminder (
   period int NOT NULL,
   duration text NOT NULL REFERENCES task_due_date_reminder_duration(code) ON DELETE CASCADE
 );
+

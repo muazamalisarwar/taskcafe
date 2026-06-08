@@ -7,3 +7,4 @@ mutation unassignTask($taskID: UUID!, $userID: UUID!) {
     id
   }
 }
+

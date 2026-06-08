@@ -3,3 +3,4 @@ CREATE TABLE system_options (
   key text NOT NULL UNIQUE,
   value text
 );
+

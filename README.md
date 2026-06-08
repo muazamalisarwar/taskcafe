@@ -109,7 +109,7 @@ Make sure to fill out the database section of the config in order to connect it 
 
 Then run the database migrations with `taskcafe migrate`.
 
-Now you can run the web interface by running `taskcafe web`.
+Now you can run the web interface by: Muazam Ali
 
 [A more detailed guide for installing on Ubuntu/Debian](https://github.com/JordanKnott/taskcafe/wiki/Installation-(ubuntu-debian))
 
@@ -134,3 +134,4 @@ There is also a [Code of Conduct](https://github.com/JordanKnott/taskcafe/blob/m
 ## License
 
 [MIT License](LICENSE)
+

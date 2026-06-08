@@ -110,3 +110,4 @@ export const CancelAdd = styled.div`
   width: 32px;
   cursor: pointer;
 `;
+

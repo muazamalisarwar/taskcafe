@@ -98,3 +98,4 @@ const LabelManager: React.FC<Props> = ({
   );
 };
 export default LabelManager;
+

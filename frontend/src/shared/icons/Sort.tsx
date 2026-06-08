@@ -10,3 +10,4 @@ const Sort: React.FC<IconProps> = ({ width = '16px', height = '16px', className 
 };
 
 export default Sort;
+

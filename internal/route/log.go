@@ -31,3 +31,4 @@ func (h *TaskcafeHandler) HandleClientLog(w http.ResponseWriter, r *http.Request
 		log.WithField("level", logEntry.Level).WithField("message", logEntry.Message).Info("found log")
 	}
 }
+

@@ -59,3 +59,4 @@ export const CREATE_USER_MUTATION = gql`
 `;
 
 export default CREATE_USER_MUTATION;
+

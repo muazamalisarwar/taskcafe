@@ -17,3 +17,4 @@ const useOnEscapeKeyDown = (isListening: boolean, onEscapeKeyDown: () => void) =
   }, [isListening, onEscapeKeyDown]);
 };
 export default useOnEscapeKeyDown;
+

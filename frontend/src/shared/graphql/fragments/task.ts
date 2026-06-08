@@ -57,3 +57,4 @@ const TASK_FRAGMENT = gql`
 `;
 
 export default TASK_FRAGMENT;
+

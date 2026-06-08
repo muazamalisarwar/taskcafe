@@ -14,3 +14,4 @@ const Question = ({ size, color }: Props) => {
 };
 
 export default Question;
+

@@ -11,3 +11,4 @@ mutation updateProjectLabel($projectLabelID: UUID!, $labelColorID: UUID!, $name:
     name
   }
 }
+

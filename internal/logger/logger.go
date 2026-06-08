@@ -19,3 +19,4 @@ func New(ctx context.Context) *log.Entry {
 	}
 	return entry
 }
+

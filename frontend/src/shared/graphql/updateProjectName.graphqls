@@ -4,3 +4,4 @@ mutation updateProjectName($projectID: UUID!, $name: String!) {
     name
   }
 }
+

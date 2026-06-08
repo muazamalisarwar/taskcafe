@@ -10,3 +10,4 @@ mutation updateTaskGroupName($taskGroupID: UUID!, $name: String!) {
   ${TASK_FRAGMENT}
 }
 `;
+

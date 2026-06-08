@@ -40,3 +40,4 @@ export const TOP_NAVBAR_QUERY = gql`
 `;
 
 export default TOP_NAVBAR_QUERY;
+

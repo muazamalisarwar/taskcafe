@@ -283,3 +283,4 @@ func IsProjectPublic(ctx context.Context, repo db.Repository, projectID uuid.UUI
 	}
 	return true, nil
 }
+

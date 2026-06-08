@@ -24,3 +24,4 @@ func UnmarshalUUID(v interface{}) (uuid.UUID, error) {
 	}
 	return uuid.UUID{}, errors.New("uuid must be a string")
 }
+

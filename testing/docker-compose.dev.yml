@@ -24,3 +24,4 @@ services:
 networks:
   taskcafe-dev-test:
     driver: bridge
+

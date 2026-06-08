@@ -195,3 +195,4 @@ const TeamProjects: React.FC<TeamProjectsProps> = ({ teamID }) => {
 };
 
 export default TeamProjects;
+

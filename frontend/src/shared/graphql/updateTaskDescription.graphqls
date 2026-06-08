@@ -4,3 +4,4 @@ mutation updateTaskDescription($taskID: UUID!, $description: String!) {
     description
   }
 }
+

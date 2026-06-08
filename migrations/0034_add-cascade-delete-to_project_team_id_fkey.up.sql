@@ -4,3 +4,4 @@ ALTER TABLE project
   FOREIGN KEY (team_id)
   REFERENCES team(team_id)
   ON DELETE CASCADE;
+

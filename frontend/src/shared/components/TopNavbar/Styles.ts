@@ -351,3 +351,4 @@ export const TaskcafeLogo = styled(Taskcafe)`
   fill: ${(props) => props.theme.colors.text.primary};
   stroke: ${(props) => props.theme.colors.text.primary};
 `;
+

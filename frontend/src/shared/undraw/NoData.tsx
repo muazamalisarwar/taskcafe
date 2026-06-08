@@ -102,3 +102,4 @@ const AccessAccount = ({ width, height }: Props) => {
   );
 };
 export default AccessAccount;
+

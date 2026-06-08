@@ -5,3 +5,4 @@ CREATE TABLE project_member_invited (
   user_account_invited_id uuid NOT NULL
     REFERENCES user_account_invited(user_account_invited_id) ON DELETE CASCADE
 );
+

@@ -27,3 +27,4 @@ type ToggleTaskLabelPayload {
   active: Boolean!
   task: Task!
 }
+

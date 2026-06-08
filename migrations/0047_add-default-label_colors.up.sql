@@ -14,3 +14,4 @@ INSERT INTO label_color (color_hex, position, name ) VALUES ( '#e362e3', 6.0, 'm
 INSERT INTO label_color (color_hex, position, name ) VALUES ( '#ea4e9d', 6.0, 'hot_pink' );
 INSERT INTO label_color (color_hex, position, name ) VALUES ( '#fc91ad', 6.0, 'pink' );
 INSERT INTO label_color (color_hex, position, name ) VALUES ( '#8da3a6', 6.0, 'cool_gray' );
+

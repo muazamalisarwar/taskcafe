@@ -11,3 +11,4 @@ mutation createProjectLabel($projectID: UUID!, $labelColorID: UUID!, $name: Stri
     name
   }
 }
+

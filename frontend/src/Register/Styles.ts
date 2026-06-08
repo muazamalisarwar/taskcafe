@@ -11,3 +11,4 @@ export const Container = styled.div`
 export const LoginWrapper = styled.div`
   width: 60%;
 `;
+

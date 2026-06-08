@@ -41,3 +41,4 @@ type UpdateTeamMemberRolePayload {
   teamID: UUID!
   member: Member!
 }
+

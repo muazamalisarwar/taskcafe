@@ -119,3 +119,4 @@ func runMigration(db *sqlx.DB) error {
 	}
 	return nil
 }
+

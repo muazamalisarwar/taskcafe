@@ -18,3 +18,4 @@ CREATE TABLE notification_notified (
 );
 
 CREATE INDEX idx_notification_pagination ON notification (created_on, notification_id);
+

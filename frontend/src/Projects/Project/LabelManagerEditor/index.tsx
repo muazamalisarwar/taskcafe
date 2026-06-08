@@ -140,3 +140,4 @@ const LabelManagerEditor: React.FC<LabelManagerEditorProps> = ({
 };
 
 export default LabelManagerEditor;
+

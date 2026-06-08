@@ -5,3 +5,4 @@ const TeamSettings = () => {
 };
 
 export default TeamSettings;
+

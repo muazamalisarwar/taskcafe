@@ -285,3 +285,4 @@ export const CompleteIcon = styled(CheckCircle)`
 export const EditorContent = styled.div`
   display: flex;
 `;
+

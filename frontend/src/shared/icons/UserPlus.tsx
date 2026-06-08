@@ -10,3 +10,4 @@ const UserPlus: React.FC<IconProps> = ({ width = '16px', height = '16px', onClic
 };
 
 export default UserPlus;
+

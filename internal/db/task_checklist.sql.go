@@ -342,3 +342,4 @@ func (q *Queries) UpdateTaskChecklistPosition(ctx context.Context, arg UpdateTas
 	)
 	return i, err
 }
+

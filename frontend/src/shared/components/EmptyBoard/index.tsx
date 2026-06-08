@@ -93,3 +93,4 @@ const EmptyBoard: React.FC = () => {
 };
 
 export default EmptyBoard;
+

@@ -7,3 +7,4 @@ SELECT * FROM task_assigned WHERE task_id = $1;
 
 -- name: DeleteTaskAssignedByID :one
 DELETE FROM task_assigned WHERE task_id = $1 AND user_id = $2 RETURNING *;
+

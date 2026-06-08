@@ -166,3 +166,4 @@ func (q *Queries) UpdateProjectLabelName(ctx context.Context, arg UpdateProjectL
 	)
 	return i, err
 }
+

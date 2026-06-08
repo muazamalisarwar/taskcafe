@@ -25,3 +25,4 @@ SELECT team_id, role_code FROM team_member WHERE user_id = $1;
 -- name: GetTeamsForUserIDWhereAdmin :many
 SELECT team.* FROM team_member INNER JOIN team
   ON team.team_id = team_member.team_id  WHERE (role_code = 'admin' OR role_code = 'member') AND user_id = $1;
+

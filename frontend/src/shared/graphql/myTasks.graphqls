@@ -25,3 +25,4 @@ query myTasks($status: MyTasksStatus!, $sort: MyTasksSort!) {
     }
   }
 }
+

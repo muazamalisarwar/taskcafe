@@ -147,3 +147,4 @@ const PublicConfirm: React.FC<PublicConfirmProps> = ({ onConfirm }) => {
 
 export { DeleteConfirm, PublicConfirm };
 export default ProjectSettings;
+

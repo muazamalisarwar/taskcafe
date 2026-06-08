@@ -4,3 +4,4 @@ ALTER TABLE task_assigned
   FOREIGN KEY (user_id)
   REFERENCES user_account(user_id)
   ON DELETE CASCADE;
+

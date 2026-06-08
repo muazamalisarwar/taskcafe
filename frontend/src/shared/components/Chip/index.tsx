@@ -69,3 +69,4 @@ const Chip: React.FC<ChipProps> = ({ label, onClose, color, className }) => {
 };
 
 export default Chip;
+

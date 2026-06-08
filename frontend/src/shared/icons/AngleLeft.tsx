@@ -17,3 +17,4 @@ const AngleLeft = ({ size, color }: Props) => {
 };
 
 export default AngleLeft;
+

@@ -25,3 +25,4 @@ CREATE TABLE task_activity (
   activity_type_id int NOT NULL REFERENCES task_activity_type(task_activity_type_id),
   data jsonb
 );
+

@@ -4,3 +4,4 @@ CREATE TABLE task_label (
   project_label_id uuid NOT NULL REFERENCES project_label(project_label_id),
   assigned_date timestamptz NOT NULL
 );
+

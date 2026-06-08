@@ -300,3 +300,4 @@ func (r *userAccountResolver) Member(ctx context.Context, obj *db.UserAccount) (
 func (r *Resolver) UserAccount() UserAccountResolver { return &userAccountResolver{r} }
 
 type userAccountResolver struct{ *Resolver }
+

@@ -1229,3 +1229,4 @@ func (e *ShareStatus) UnmarshalGQL(v interface{}) error {
 func (e ShareStatus) MarshalGQL(w io.Writer) {
 	fmt.Fprint(w, strconv.Quote(e.String()))
 }
+

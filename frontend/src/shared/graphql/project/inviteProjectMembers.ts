@@ -27,3 +27,4 @@ export const INVITE_PROJECT_MEMBERS_MUTATION = gql`
 `;
 
 export default INVITE_PROJECT_MEMBERS_MUTATION;
+

@@ -4,3 +4,4 @@ CREATE TABLE task_watcher (
   user_id uuid NOT NULL REFERENCES user_account(user_id) ON DELETE CASCADE,
   watched_at timestamptz NOT NULL
 );
+

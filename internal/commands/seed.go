@@ -150,3 +150,4 @@ func newSeedCmd() *cobra.Command {
 	viper.SetDefault("migrate", false)
 	return cc
 }
+

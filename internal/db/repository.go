@@ -17,3 +17,4 @@ func NewRepository(db *sqlx.DB) *Repository {
 		db:      db,
 	}
 }
+

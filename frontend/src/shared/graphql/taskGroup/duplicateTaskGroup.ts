@@ -24,3 +24,4 @@ mutation duplicateTaskGroup($taskGroupID: UUID!, $name: String!, $position: Floa
   ${TASK_FRAGMENT}
 }
 `;
+

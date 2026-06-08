@@ -11,3 +11,4 @@ export const CREATE_TEAM_MUTATION = gql`
 `;
 
 export default CREATE_TEAM_MUTATION;
+

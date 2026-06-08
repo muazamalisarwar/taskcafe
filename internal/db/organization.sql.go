@@ -50,3 +50,4 @@ func (q *Queries) GetAllOrganizations(ctx context.Context) ([]Organization, erro
 	}
 	return items, nil
 }
+

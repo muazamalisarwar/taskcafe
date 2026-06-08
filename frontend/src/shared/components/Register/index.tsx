@@ -141,3 +141,4 @@ const Register = ({ onSubmit, registered = false }: RegisterProps) => {
 };
 
 export default Register;
+

@@ -370,3 +370,4 @@ export const ContainerDiamond = styled.div<{ borders: boolean; color: string; in
       border-color: #414561;
     `}
 `;
+

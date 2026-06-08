@@ -10,3 +10,4 @@ const CheckSquare: React.FC<IconProps> = ({ width = '16px', height = '16px', onC
 };
 
 export default CheckSquare;
+

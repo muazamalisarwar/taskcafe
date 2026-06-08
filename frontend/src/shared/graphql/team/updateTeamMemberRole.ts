@@ -16,3 +16,4 @@ export const UPDATE_TEAM_MEMBER_ROLE_MUTATION = gql`
 `;
 
 export default UPDATE_TEAM_MEMBER_ROLE_MUTATION;
+

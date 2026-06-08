@@ -62,3 +62,4 @@ export const InviteContainer = styled.div`
   display: flex;
   flex-direction: column;
 `;
+

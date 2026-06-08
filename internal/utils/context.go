@@ -13,3 +13,4 @@ const (
 	// OrgRoleKey is the key for the organization role code of the authenticated user
 	OrgRoleKey ContextKey = "org_role"
 )
+

@@ -7,3 +7,4 @@ CREATE TABLE task_comment (
   pinned boolean NOT NULL DEFAULT false,
   message TEXT NOT NULL
 );
+

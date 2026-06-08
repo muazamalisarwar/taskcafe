@@ -10,3 +10,4 @@ const ChevronRight: React.FC<IconProps> = ({ width = '16px', height = '16px', cl
 };
 
 export default ChevronRight;
+

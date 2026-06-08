@@ -79,3 +79,4 @@ const LabelManager = ({ labelColors, label, onLabelEdit, onLabelDelete }: Props)
   );
 };
 export default LabelManager;
+

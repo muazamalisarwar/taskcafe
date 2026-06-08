@@ -4,3 +4,4 @@ ALTER TABLE task
   FOREIGN KEY (task_group_id)
   REFERENCES task_group(task_group_id)
   ON DELETE CASCADE;
+

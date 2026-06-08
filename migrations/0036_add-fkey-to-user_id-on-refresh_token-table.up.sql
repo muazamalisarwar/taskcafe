@@ -3,3 +3,4 @@ ALTER TABLE refresh_token
   FOREIGN KEY (user_id)
   REFERENCES user_account(user_id)
   ON DELETE CASCADE;
+

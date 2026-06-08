@@ -413,3 +413,4 @@ const NewTaskEntry: React.FC<NewTaskEntryProps> = ({ onClick }) => {
 };
 
 export { NewTaskEntry };
+

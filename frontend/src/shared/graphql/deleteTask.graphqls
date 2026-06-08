@@ -3,3 +3,4 @@ mutation deleteTask($taskID: UUID!) {
     taskID
   }
 }
+

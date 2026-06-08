@@ -17,3 +17,4 @@ export const UPDATE_USER_INFO_MUTATION = gql`
 `;
 
 export default UPDATE_USER_INFO_MUTATION;
+

@@ -65,3 +65,4 @@ const ActivityMessage: React.FC<ActivityMessageProps> = ({ type, data }) => {
 };
 
 export default ActivityMessage;
+

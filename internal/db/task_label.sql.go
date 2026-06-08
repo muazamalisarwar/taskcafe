@@ -124,3 +124,4 @@ func (q *Queries) GetTaskLabelsForTaskID(ctx context.Context, taskID uuid.UUID) 
 	}
 	return items, nil
 }
+

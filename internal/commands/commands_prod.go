@@ -9,3 +9,4 @@ import (
 func init() {
 	migration = migrations.Migrations
 }
+

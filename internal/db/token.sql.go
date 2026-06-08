@@ -74,3 +74,4 @@ func (q *Queries) GetAuthTokenByID(ctx context.Context, tokenID uuid.UUID) (Auth
 	)
 	return i, err
 }
+

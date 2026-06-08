@@ -22,3 +22,4 @@ const Ellipsis = ({ size, color, vertical }: Props) => {
 };
 
 export default Ellipsis;
+
